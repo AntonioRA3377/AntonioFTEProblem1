@@ -1,0 +1,16 @@
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\bin\Debug\net8.0-windows\Antonio_FTEProblem1.exe
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\bin\Debug\net8.0-windows\Antonio_FTEProblem1.deps.json
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\bin\Debug\net8.0-windows\Antonio_FTEProblem1.runtimeconfig.json
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\bin\Debug\net8.0-windows\Antonio_FTEProblem1.dll
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\bin\Debug\net8.0-windows\Antonio_FTEProblem1.pdb
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\Antonio_FTEProblem1.Form1.resources
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\Antonio_FTEProblem1.vbproj.GenerateResource.cache
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\Antonio_FTEProblem1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\Antonio_FTEProblem1.AssemblyInfoInputs.cache
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\Antonio_FTEProblem1.AssemblyInfo.vb
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\Antonio_FTEProblem1.vbproj.CoreCompileInputs.cache
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\Antonio_FTEProblem1.dll
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\refint\Antonio_FTEProblem1.dll
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\Antonio_FTEProblem1.pdb
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\Antonio_FTEProblem1.genruntimeconfig.cache
+C:\Users\ReyAllenAntonio\source\repos\Antonio_FTEProblem1\Antonio_FTEProblem1\obj\Debug\net8.0-windows\ref\Antonio_FTEProblem1.dll

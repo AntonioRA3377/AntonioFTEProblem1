@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Antonio_FTEProblem1/1.0.0": {
+        "runtime": {
+          "Antonio_FTEProblem1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Antonio_FTEProblem1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
